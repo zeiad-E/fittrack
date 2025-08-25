@@ -1,0 +1,122 @@
+.header {
+    /* width: 100%; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #28a74c 0%, #2297f1 100%);
+    padding: 2rem 1.5rem;
+    min-height: 80vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.headerContent {
+    max-width: 600px;
+    color: white;
+    z-index: 2;
+    padding: 0 1rem;
+}
+
+.header h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.header p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.ctaButton {
+    background-color: white;
+    color: #28a745;
+    border: none;
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.ctaButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.headerImage {
+    width: 45%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.headerImage:hover {
+    transform: scale(1.02);
+}
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+    .header h1 {
+        font-size: 2.5rem;
+    }
+    
+    .header p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 4rem 1.5rem;
+        height: auto;
+    }
+    
+    .headerContent {
+        margin-bottom: 3rem;
+    }
+    
+    .headerImage {
+        width: 80%;
+        margin-top: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 2.2rem;
+    }
+    
+    .header p {
+        font-size: 1rem;
+    }
+    
+    .headerImage {
+        width: 90%;
+    }
+}
+
+@media (max-width: 576px) {
+    .header {
+        padding: 3rem 1rem;
+    }
+    
+    .header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .ctaButton {
+        padding: 0.7rem 1.5rem;
+        font-size: 1rem;
+    }
+    
+    .headerImage {
+        width: 100%;
+    }
+}

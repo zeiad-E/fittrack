@@ -1,0 +1,156 @@
+.footer {
+  background: #222e39;
+  color: #e4e8ef;
+  padding: 2rem 1rem 1rem;
+  font-size: 1rem;
+}
+
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  flex-wrap: wrap;
+}
+
+.logoSection {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.logoIcon {
+  font-size: 1.5rem;
+  margin-right: 0.5rem;
+  color: #38A169;
+}
+
+.logoText {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.tagline {
+  font-size: 0.95rem;
+  color: #b0b8c1;
+  margin-top: 0.5rem;
+  line-height: 1.5;
+}
+
+.navLinks {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.navLinks a {
+  color: #e4e8ef;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+
+.navLinks a:hover {
+  color: #38A169;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #374151;
+  margin: 2rem auto 1.5rem;
+  max-width: calc(100% - 3rem);
+  width: 100%;
+}
+
+.copyright {
+  text-align: center;
+  color: #b0b8c1;
+  font-size: 0.9rem;
+  padding: 0 1rem;
+  line-height: 1.5;
+}
+
+/* Tablet Styles */
+@media (max-width: 992px) {
+  .topRow {
+    padding: 0 1.5rem;
+  }
+  
+  .navLinks {
+    gap: 1.5rem;
+  }
+}
+
+/* Large Mobile Styles */
+@media (max-width: 768px) {
+  .footer {
+    padding: 2rem 0.5rem 1rem;
+  }
+  
+  .topRow {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+    padding: 0 1rem;
+  }
+  
+  .logoSection {
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+  
+  .navLinks {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    margin-top: 0.5rem;
+  }
+  
+  .divider {
+    margin: 1.5rem auto;
+    max-width: calc(100% - 2rem);
+  }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+  .footer {
+    padding: 1.5rem 0.5rem 1rem;
+  }
+  
+  .logoText {
+    font-size: 1.3rem;
+  }
+  
+  .tagline {
+    font-size: 0.9rem;
+  }
+  
+  .navLinks {
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .navLinks a {
+    font-size: 0.9rem;
+    padding: 0.2rem 0.5rem;
+  }
+  
+  .copyright {
+    font-size: 0.85rem;
+    padding: 0 0.5rem;
+  }
+}
